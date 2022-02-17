@@ -132,6 +132,7 @@ LAFMDevice.shared.callbackHandler = { json in
 ```
 
 <img width="663" alt="Screenshot 2022-02-17 at 4 23 54 PM" src="https://user-images.githubusercontent.com/7425577/154463359-cddda576-30c1-4864-b9c2-75cd30acfb5c.png">
+
 > **Example** callback response format for phone_bluetooth_status
 
 Here default CoreBluetooth status is used (refer CBManagerState in CBManager for iOS)
