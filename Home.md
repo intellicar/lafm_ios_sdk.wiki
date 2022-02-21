@@ -38,7 +38,7 @@
 }
 ```
 **Modules**
-Modules code      | Module Name | 
+Modules Name      | Module Code | 
 ---               | ---         | 
 GPS               | 1           |
 GSM               | 2           |
@@ -98,10 +98,10 @@ import LAFM
 LAFMDevice.shared.setToken(Token: JSON, phonePrivatKey: Curve25519.KeyAgreement.PrivateKey)
 ```
 
--   The token is obtained from gettoken API
+-   The token is obtained from get token API
 -   The parameter passed is in JSON format
--   phonePrivatKey is Curve25519 Private key (Mensioned above)
--  Passing the full JSON you receive from gettoken API's data object
+-   phonePrivatKey is Curve25519 Private key (Mentioned above)
+-  Passing the full JSON you receive from get token API's data object
 
 > **Example**  token
 
@@ -132,8 +132,8 @@ gsm                        | GSM information                                    
 can                        | CAN information                                            |
 acc                        | accelerometer information                                  |
 device_io                  | Device I/O Information                                     |
-device_info                | Device Informations                                        |
-timestamp                  | Create connection between mobile app and device (Optional -  no needed to call, when an action is 
+device_info                | Device Information |
+timestamp                  | Create a connection between mobile app and device (Optional -  no need to call, when an action is 
 **Status**                 |                                                            |
 connection_status          | Current Bluetooth connection status                        |
 phone_bluetooth_status     |Mobile Bluetooth state code ( Default CoreBluetooth states) |
@@ -162,7 +162,7 @@ connecting                      | Starting connection process for the device fou
 failledToConnect                | Unable to establish a connection with device               | 
 connected                       | Connection with device successfully                        |
 disConnected                    | Connection closed                                          |
-authorized                      | Valid connection to device (Valid token)                   |
+authorized                      | Valid connection to the device (Valid token)                   |
 unAuthorized                    | InValide connection to device (InValid token)              |
 
 > **Example** callback response format for phone_bluetooth_status
@@ -178,9 +178,32 @@ Here default CoreBluetooth status is used (refer CBManagerState in CBManager for
 ```
 
 
-<img width="648" alt="Screenshot 2022-02-17 at 4 25 30 PM" src="https://user-images.githubusercontent.com/7425577/154464291-e4d9f407-4e54-401c-86c9-8df976945d3c.png">
+CBManagerState                  | Description     | 
+---                             | ---             |  
+unknown                         | 0               |
+resetting                       | 1               |
+unsupported                     | 2               |
+unauthorized                    | 3               |
+poweredOff                      | 4               |
+poweredOn                       | 5               | 
 
-<img width="655" alt="Screenshot 2022-02-21 at 3 40 16 PM" src="https://user-images.githubusercontent.com/7425577/154934361-bf631d45-095e-44e3-ba04-ea2c5b9ee381.png">
+
+**Error Codes**
+CBManagerState                  | Description                                                | 
+---                             | ---                                                        |  
+-1                              | token not found                                            |
+-2                              | device_name not found                                      |
+-3                              | phonePrivatKey not found                                   |
+-4                              | scan stopped due to timeout                                |
+-5                              | connection time exceeded                                   |
+-6                              | Phone Bluetooth not in powered on state                    | 
+1                               | Internal Error (Public key not available)                  |
+2                               | Token public key not matching with device public key       |
+4                               | Internal Error Encryption key not generated                |
+8                               | Validity out of range, Premature/Expired validity          |
+16                              | Token signature not valid                                  |
+32                              | Expired Token received                                     | 
+
 
 ## 3. Sending Commands
 ```
@@ -205,7 +228,7 @@ get_can           | To get CAN data                 |
 get_acc           | To get accelerometer data       |
 get_device_io     | To get device I/O               |
 get_device_info   | To get device details           |
-connect           | Create connection between mobile app and device (Optional -  no needed to call, when an action is performed connection check is automatically done)             |
+connect           | Create a connection between mobile app and device (Optional -  no need to call, when an action is performed connection check is automatically done)             |
 disconnect        | To end an existing connection   |
 
 
