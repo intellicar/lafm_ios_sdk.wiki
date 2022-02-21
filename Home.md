@@ -37,7 +37,15 @@
 	"msg": "Got the token"
 }
 ```
-<img width="622" alt="Screenshot 2022-02-17 at 4 07 14 PM" src="https://user-images.githubusercontent.com/7425577/154458664-ee3c855a-cede-4c23-ba67-d74a1f0275b6.png">
+**Modules**
+Modules code      | Module Name | 
+---               | ---         | 
+GPS               | 1           |
+GSM               | 2           |
+Accelerometer     | 3           |
+DeviceIO          | 5           |
+Device Info       | 6           |
+CAN               | 12          |
 
 ### phonePrivateKey & phone_publickey
 
