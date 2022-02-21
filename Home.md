@@ -124,7 +124,19 @@ LAFMDevice.shared.callbackHandler = { json in
 -   Any operation performed or any updates from the device will be received from this callback
 -   Data received will be in JSON format
 
-<img width="664" alt="Screenshot 2022-02-17 at 4 19 33 PM" src="https://user-images.githubusercontent.com/7425577/154461842-6aa3d624-490e-4344-a527-2e00e9d34ef0.png">
+**Types of Message**
+Type of messages           | Description                                                | 
+---                        | ---                                                        |  
+gps                        | GPS information                                            |
+gsm                        | GSM information                                            |
+can                        | CAN information                                            |
+acc                        | accelerometer information                                  |
+device_io                  | Device I/O Information                                     |
+device_info                | Device Informations                                        |
+timestamp                  | Create connection between mobile app and device (Optional -  no needed to call, when an action is 
+**Status**                 |                                                            |
+connection_status          | Current Bluetooth connection status                        |
+phone_bluetooth_status     |Mobile Bluetooth state code ( Default CoreBluetooth states) |
 
 
 > **Example** callback response format for connection_status
