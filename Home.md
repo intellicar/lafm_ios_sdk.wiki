@@ -148,8 +148,7 @@ Here default CoreBluetooth status is used (refer CBManagerState in CBManager for
 
 <img width="648" alt="Screenshot 2022-02-17 at 4 25 30 PM" src="https://user-images.githubusercontent.com/7425577/154464291-e4d9f407-4e54-401c-86c9-8df976945d3c.png">
 
-<img width="648" alt="Screenshot 2022-02-17 at 4 25 43 PM" src="https://user-images.githubusercontent.com/7425577/154464683-27d572db-9c77-4ab3-bd88-db2431c92bd0.png">
-
+<img width="655" alt="Screenshot 2022-02-21 at 3 40 16 PM" src="https://user-images.githubusercontent.com/7425577/154934361-bf631d45-095e-44e3-ba04-ea2c5b9ee381.png">
 
 ## 3. Sending Commands
 ```
