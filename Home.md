@@ -150,8 +150,20 @@ phone_bluetooth_status     |Mobile Bluetooth state code ( Default CoreBluetooth 
 	}
 }
 ```
+**Connection Status**
 
-<img width="663" alt="Screenshot 2022-02-17 at 4 23 54 PM" src="https://user-images.githubusercontent.com/7425577/154463359-cddda576-30c1-4864-b9c2-75cd30acfb5c.png">
+Connection Status               | Description                                                | 
+---                             | ---                                                        |  
+scanning                        | Scanning for device                                        |
+scanningStoped                  | Scanning stoped                                            |
+found                           | Device found when scanning                                 |
+notFound                        |Device not found after scanning                             |
+connecting                      | Starting connection process for the device found           |
+failledToConnect                | Unable to establish a connection with device               | 
+connected                       | Connection with device successfully                        |
+disConnected                    | Connection closed                                          |
+authorized                      | Valid connection to device (Valid token)                   |
+unAuthorized                    | InValide connection to device (InValid token)              |
 
 > **Example** callback response format for phone_bluetooth_status
 
