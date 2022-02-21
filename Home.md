@@ -173,5 +173,15 @@ LAFMDevice.shared.exec(command: json)
 ```
 
 
-<img width="654" alt="Screenshot 2022-02-17 at 4 29 04 PM" src="https://user-images.githubusercontent.com/7425577/154466166-960459ae-db4d-401d-be62-8e5af2d0037c.png">
+Actions           | Description                     | 
+---               | ---                             | 
+get_gps           | To get GPS data                 |
+get_gsm           | To get GSM data                 |
+get_can           | To get CAN data                 |
+get_acc           | To get accelerometer data       |
+get_device_io     | To get device I/O               |
+get_device_info   | To get device details           |
+connect           | Create connection between mobile app and device (Optional -  no needed to call, when an action is performed connection check is automatically done)             |
+disconnect        | To end an existing connection   |
+
 
