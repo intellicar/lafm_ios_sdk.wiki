@@ -6,7 +6,7 @@
 
     
 
->  **https://archiver1.intellicar.in/apiplatform/getlaftoken**
+>  **https://apiplatform.intellicar.in/getlaftoken**
 
 > **Param**
 
