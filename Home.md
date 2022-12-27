@@ -15,7 +15,7 @@
 	"device_id":"3B0D2AE9F56B7A34",
 	"starttime":164458163800,
 	"endtime": 1676117638000,
-	"modules":[ 1, 2, 3, 4, 5 ,6,12],
+	"modules":[ 1, 2, 3, 4, 5, 6, 12, 1000, 1001],
 	"phone_publickey":"DB6745BB159E85EEC52D356C36035D1E0968928391AAACFFC72C092E47C05549"
 }
 ```
@@ -46,6 +46,8 @@ Accelerometer     | 3           |
 DeviceIO          | 5           |
 Device Info       | 6           |
 CAN               | 12          |
+Lock              | 1000        |
+Unlock            | 1001        |
 
 ### phonePrivateKey & phone_publickey
 
